@@ -1,5 +1,60 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
+body {
+    background: #0E7E12;
+    box-sizing: border-box;
+}
+
+.card {
+    text-align: center;
+    margin: auto;
+    height: 500px;
+    width: 300px;
+    font-size: 80px;
+    padding: 20px;
+    padding-top: 180px;
     background: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    position: relative;
+
+    &:before {
+     position: absolute;
+        top: 20px;
+        left: 20px;
+        font-size: 80px;
+
+    }
+
+    &:after {
+
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        font-size: 80px;
+        transform: rotate(180deg);
+    }
+
+    &.spade:before,
+    &.spade:after {
+        content: '\2660';
+    }
+
+    &.club:before,
+    &.club:after {
+        content: '\2663';
+    }
+
+    &.heart:before,
+    &.heart:after {
+        content: '\2665';
+        color: red;
+    }
+
+    &.diamont:before,
+    &.diamont:after {
+        content: '\2666';
+        color: red;
+    }
+
 }
